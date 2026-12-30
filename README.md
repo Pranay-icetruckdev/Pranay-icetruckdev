@@ -41,8 +41,6 @@
         <tr><td><b>Focus</b></td><td>Full-Stack &amp; Applied AI</td></tr>
         <tr><td><b>Goal</b></td><td>Forward Deployed Engineer</td></tr>
         <tr><td><b>Honors</b></td><td>NPTEL Top 5% (Blockchain)</td></tr>
-        <tr><td><b>Research</b></td><td>AI for TB detection</td></tr>
-        <tr><td><b>Hackathons</b></td><td>SIH Team Lead · 3 total</td></tr>
       </table>
     </td>
   </tr>
@@ -54,28 +52,40 @@
 
 <table>
   <tr>
-    <td width="100%">
+    <td width="56" align="center" valign="middle">
+      <a href="https://klaymo.me"><img src="https://www.klaymo.me/icon.svg?v=2" width="38" height="38" alt="Klaymo logo" /></a>
+    </td>
+    <td>
       <p><b>01 &nbsp;·&nbsp; Klaymo</b> &nbsp;<code>Beta</code> &nbsp;&nbsp;—&nbsp;&nbsp; <a href="https://klaymo.me">Live Demo ↗</a></p>
       <p>Micro-task marketplace for India with escrow-backed campaigns, guided proof runs, and zero-fee ₹ payouts to UPI or bank accounts.</p>
       <p><sub>Next.js &nbsp;·&nbsp; Fastify &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Supabase &nbsp;·&nbsp; BullMQ &nbsp;·&nbsp; Upstash Redis &nbsp;·&nbsp; S3 / R2</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td width="56" align="center" valign="middle">
+      <a href="https://raven-web-pi.vercel.app/"><img src="https://raven-web-pi.vercel.app/images/raven-icon.png" width="38" height="38" alt="Raven logo" /></a>
+    </td>
+    <td>
       <p><b>02 &nbsp;·&nbsp; Raven</b> &nbsp;<code>Active</code> &nbsp;&nbsp;—&nbsp;&nbsp; <a href="https://raven-web-pi.vercel.app/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Pranay-icetruckdev/Raven">Source ↗</a></p>
       <p>Offline-first Android LLM client that natively profiles phone hardware to download and stream the right local GGUF model — plus local RAG, OCR, and optional BYOK cloud fallback.</p>
       <p><sub>TypeScript &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Expo Router &nbsp;·&nbsp; llama.rn &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; SQLite &nbsp;·&nbsp; ML Kit OCR</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td width="56" align="center" valign="middle">
+      <a href="https://skillpath-ai-orpin.vercel.app/"><img src="https://skillpath-ai-orpin.vercel.app/icon.svg" width="38" height="38" alt="SkillPath AI logo" /></a>
+    </td>
+    <td>
       <p><b>03 &nbsp;·&nbsp; SkillPath AI</b> &nbsp;<code>Active</code> &nbsp;&nbsp;—&nbsp;&nbsp; <a href="https://skillpath-ai-orpin.vercel.app/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Pranay-icetruckdev/skillpath-ai">Source ↗</a></p>
       <p>Turns any skill into a staged learning roadmap with interactive node tracking, checklists, community cloning, and a progress-aware AI mentor powered by Gemini and Groq.</p>
       <p><sub>Next.js 16 &nbsp;·&nbsp; React 19 &nbsp;·&nbsp; Tailwind v4 &nbsp;·&nbsp; Supabase / RLS &nbsp;·&nbsp; Gemini API &nbsp;·&nbsp; Groq API</sub></p>
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td width="56" align="center" valign="middle">
+      <a href="https://bug-lens-sigma.vercel.app/"><img src="./assets/buglens.svg" width="38" height="38" alt="BugLens logo" /></a>
+    </td>
+    <td>
       <p><b>04 &nbsp;·&nbsp; BugLens</b> &nbsp;<code>Active</code> &nbsp;&nbsp;—&nbsp;&nbsp; <a href="https://bug-lens-sigma.vercel.app/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Pranay-icetruckdev/Bug-lens">Source ↗</a></p>
       <p>Multimodal AI code debugger that pulls pasted snippets, 20+ local file types, GitHub repos, and error screenshots into one structured Gemini review with line refs and copy-ready fixes.</p>
       <p><sub>React &nbsp;·&nbsp; Vite &nbsp;·&nbsp; Firebase Auth &nbsp;·&nbsp; Gemini API &nbsp;·&nbsp; GitHub REST API</sub></p>
@@ -115,7 +125,7 @@ Expo &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Fastify &nbsp;·&nbsp; BullMQ &n
 
 ### Education & Milestones
 
-- **B.Tech in Computer Science & Engineering** *(2024–2028 · 3rd Year)* — Satyug Darshan Institute of Engineering & Technology (SDIET), affiliated to J.C. Bose University (YMCA)
+- **B.Tech in Computer Science & Engineering** *(2024–2028 · 3rd Year)*
 - **NPTEL Top 5%** — Blockchain and its Applications
 - **NPTEL Certificate** — Software Project Management
 - **Research** — Co-authored a study comparing AI models for tuberculosis detection
@@ -144,9 +154,9 @@ Expo &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Fastify &nbsp;·&nbsp; BullMQ &n
 
 <p>
   <a href="https://github.com/Pranay-icetruckdev"><img src="https://img.shields.io/badge/GitHub-Follow-1c2d42?style=for-the-badge&logo=github&logoColor=d0ebff" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/YOUR_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-1c2d42?style=for-the-badge&logo=linkedin&logoColor=a5d8ff" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Say%20Hi-1c2d42?style=for-the-badge&logo=maildotru&logoColor=d0ebff" alt="Email" /></a>
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-1c2d42?style=for-the-badge&logo=vercel&logoColor=eef6fc" alt="Portfolio" /></a>
+  <a href="www.linkedin.com/in/pranay-dara-318197268"><img src="https://img.shields.io/badge/LinkedIn-Connect-1c2d42?style=for-the-badge&logo=linkedin&logoColor=a5d8ff" alt="LinkedIn" /></a>
+  <a href="mailto:pranaydara09@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-1c2d42?style=for-the-badge&logo=maildotru&logoColor=d0ebff" alt="Email" /></a>
+  <a href="https://portfolio-pranay-two.vercel.app/#/"><img src="https://img.shields.io/badge/Portfolio-Visit-1c2d42?style=for-the-badge&logo=vercel&logoColor=eef6fc" alt="Portfolio" /></a>
   <a href="https://YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-PDF-1c2d42?style=for-the-badge&logo=googledocs&logoColor=a5d8ff" alt="Resume" /></a>
 </p>
 
@@ -157,4 +167,3 @@ Expo &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Fastify &nbsp;·&nbsp; BullMQ &n
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,30:1b4965,50:62b6cb,70:1b4965,100:0d1117&height=6&section=footer" width="100%" alt="Frost accent bar" />
 
 </div>
-
